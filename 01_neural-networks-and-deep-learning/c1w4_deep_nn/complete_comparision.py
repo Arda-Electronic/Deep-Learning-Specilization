@@ -3,7 +3,6 @@ Complete Model Comparison: Shallow Neural Network vs. Deep Neural Network
 Course 1 (Week 3 vs. Week 4) Benchmark on the Breast Cancer Dataset.
 """
 
-import os
 import sys
 from pathlib import Path
 import matplotlib.pyplot as plt
